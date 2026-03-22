@@ -2,14 +2,11 @@ import React from 'react'
 import './Cars.css'
 import {Car, Cog, Fuel, MapPin, Star, Users} from 'lucide-react'
 import motor from './Folder/motor.jpg' 
-import motor2 from './Folder/motor2.jpg'
 import car1 from './Folder/car1.jpg'
 import car3 from './Folder/car3.jpg'
 import car4 from './Folder/car4.jpg'
 import car5 from './Folder/car5.jpg'
 import car7 from './Folder/car7.jpg'
-import car9 from './Folder/car9.jpg'
-
 
 const Cars = () => {
   return (
